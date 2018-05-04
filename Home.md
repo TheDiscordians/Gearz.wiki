@@ -21,4 +21,4 @@ We do have an awesome team of people working to improve your experience with **G
 
 ## Other information
 Various other topics are described to help make your experience with **Gearz** easy.
-click [here]() to have a look at it.
+click [here](https://github.com/TheDiscordians/Gearz/wiki/Topics) to have a look at it.
