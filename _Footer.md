@@ -1,1 +1,1 @@
-_Got a problem ??_  **If yes then contact us right away** [**here**](https://discord.gg/U97Cxrx)
+_Do you enjoy using **Gearz** ??_ **If yes then you can show you love by upvoting it** [**here**](https://discordbots.org/bot/367202192609902593/vote).
