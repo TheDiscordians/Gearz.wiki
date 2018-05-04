@@ -3,7 +3,6 @@ Have a look at it and try using Gearz. But if you still feel problem, we are alw
 
 ## Informational
 - [Features](https://github.com/TheDiscordians/Gearz/wiki/Features)
-- [Commands](https://github.com/TheDiscordians/Gearz/wiki/Commands)
 - [Teams and Credits](https://github.com/TheDiscordians/Gearz/wiki/Team-and-credits)
 
 ## Guides
