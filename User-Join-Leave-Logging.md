@@ -44,5 +44,4 @@ For that you simply have to use the following templates when you edit the welcom
 You are able to customize the welcome image that **Gearz** displays with something custom.
 `greetingImageID` is the setting key which determines which image is to be used. Initially its valud is set to `default`. And you can customize it to anything available.
 
-Some of the available greeting images are:
-- `default`
+More information about this topic is available here ---> [CLICK ME](https://github.com/TheDiscordians/Gearz/wiki/Join-Leave-Images)
