@@ -14,6 +14,7 @@ We do have an awesome team of people working to improve your experience with **G
 
 [![Discord Bots](https://discordbots.org/api/widget/367202192609902593.svg)](https://discordbots.org/bot/367202192609902593) 
 [![Bots for discord](https://botsfordiscord.com/api/v1/bots/367202192609902593/embed?theme=dark)](https://botsfordiscord.com/bot/367202192609902593)
+[![Gearz](https://bots.ondiscord.xyz/bots/367202192609902593/embed?theme=dark)](https://bots.ondiscord.xyz/bots/367202192609902593)
 
 ## Quick Links
 - [Discord Server](https://discord.gg/U97Cxrx)
